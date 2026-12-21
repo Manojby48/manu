@@ -1,1 +1,1 @@
-print("VVCE Mysore 112 - ")
+print("VVCE Mysore 112 ")
