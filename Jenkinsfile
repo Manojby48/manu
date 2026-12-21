@@ -17,14 +17,18 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running first.py...'
-                bat 'py -3 first.py'
+
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" --version'
+
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" first.py'
             }
         }
 
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                bat 'py -3 -m py_compile first.py'
+
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" -m py_compile first.py'
             }
         }
     }
